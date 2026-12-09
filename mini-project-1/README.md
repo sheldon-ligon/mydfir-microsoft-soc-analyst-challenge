@@ -50,3 +50,38 @@ If the query returns at least one qualifying row, Sentinel groups the results fr
 I verified that the rule generated alerts by finding `MyDFIR-Shell-FailedLogonAlert` in the Defender portal’s Cases view. The 24-hour lookback overlaps across runs, so the same failed logon records can contribute to multiple alerts.
 
 ![Failed-logon detection in the Defender Cases view](images/failed-logon-rule-cases.png)
+
+## Day 7 Challenge
+
+I reviewed seven days of Windows Security logs in Microsoft Sentinel. I used KQL to find which account values had the most failed logons and check whether any of those values appeared in successful logon records.
+
+### Which accounts had the most failed logons?
+
+I filtered for Event ID `4625` and counted the failed logon records
+for each account value. I used **Last 7 days** in the Sentinel time
+picker and sorted the results to see the five highest counts.
+
+```kusto
+SecurityEvent
+| where EventID == 4625
+| where isnotempty(Account)
+| summarize FailedLogons = count() by Account
+| top 5 by FailedLogons desc
+```
+
+`\ADMINISTRATOR` had the highest count, with **82,040 failed-logon
+records** during the review window. The query grouped account values
+as they appeared in the logs, so `\ADMINISTRATOR` and
+`\administrator` appeared in separate rows.
+
+**Figure 7. Top five account values by failed logons**
+
+![KQL query and results for the top five account values by failed logons](images/day-7-top-five-failed-logons.png)
+
+**Figure 8. Successful-logon check**
+
+![Event ID 4624 query showing no matching successful logons in the seven-day window](images/day-7-successful-logon-check.png)
+
+**Figure 9. Failed-logon event details**
+
+![Event ID 4625 results showing the hosts that recorded the failed logons](images/day-7-failed-logon-details.png)
