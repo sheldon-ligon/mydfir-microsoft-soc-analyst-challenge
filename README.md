@@ -2,26 +2,16 @@
 
 ## Purpose
 
-I’m building this portfolio to document my hands-on SOC practice and
-show how I use Microsoft security tools to analyze logs, build
-detections, and explain what the evidence supports.
+I’m building this portfolio to document my hands-on SOC practice and show how I use Microsoft security tools to analyze logs, build detections, and explain what the evidence supports.
 
 ## Challenge Overview
 
-The MyDFIR 30-Day Microsoft SOC Analyst Challenge covers Microsoft
-Sentinel, Defender for Endpoint, Defender for Office 365, and
-Microsoft Entra ID. The exercises focus on skills such as log
-analysis, alert triage, and incident investigation.
+The MyDFIR 30-Day Microsoft SOC Analyst Challenge covers Microsoft Sentinel, Defender for Endpoint, Defender for Office 365, and Microsoft Entra ID. The exercises focus on skills such as log analysis, alert triage, and incident investigation.
 
 ## Mini Projects
 
-### Mini Project 1
+### [Mini Project 1](PASTE-YOUR-MINI-PROJECT-REPO-URL-HERE)
 
-- **Tools used** — Microsoft Sentinel, the Microsoft Defender portal,
-  a Log Analytics workspace, and Kusto Query Language (KQL).
-- **Skills practiced** — Querying and summarizing security logs,
-  visualizing results in a workbook, and validating a scheduled
-  analytics rule.
-- **What I built** — I deployed the Microsoft Sentinel Training Lab,
-  worked with its sample telemetry, built a workbook view, and
-  verified that my failed-logon rule generated alerts.
+- **Dashboard** — I built a Microsoft Sentinel workbook to see when failed Windows logons were concentrated and which account values had the most failures.
+- **Detection** — I created a scheduled analytics rule for repeated failed logons and verified that it generated alerts in the Microsoft Defender portal.
+- **Day 7 Challenge** — I used KQL to review seven days of Windows Security logs, check for matching successful logons, and document my findings and recommendation.
