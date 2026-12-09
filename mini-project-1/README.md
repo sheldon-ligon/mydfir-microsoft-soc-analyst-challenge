@@ -82,6 +82,27 @@ as they appeared in the logs, so `\ADMINISTRATOR` and
 
 ![Event ID 4624 query showing no matching successful logons in the seven-day window](images/day-7-successful-logon-check.png)
 
+### Investigation and Findings
+
+On December 6, 2026, at 20:04:27 UTC, `SOC-FW-RDP` recorded a failed
+Windows logon (Event ID `4625`) for `\ADMINISTRATOR`. The source IP was
+unavailable in the event I reviewed.
+
+I reviewed seven days of Windows Security logs in Microsoft Sentinel.
+My KQL query showed that `\ADMINISTRATOR` had the highest count, with
+82,040 failed-logon records. I found no successful logons (Event ID
+`4624`) that matched the account values I checked in the available logs
+during that same period.
+
 **Figure 9. Failed-logon event details**
 
-![Event ID 4625 results showing the hosts that recorded the failed logons](images/day-7-failed-logon-details.png)
+![Event ID 4625 results showing which hosts recorded the failed logons](images/day-7-failed-logon-details.png)
+
+### Recommendation
+
+My recommendation is to review the computers that recorded the failed
+logons and check the firewall and remote-access logs to see where the
+attempts came from. If the attempts came through RDP from the public
+internet, I recommend removing public access to RDP and allowing only
+authorized administrators to connect through an approved VPN that
+requires MFA.
