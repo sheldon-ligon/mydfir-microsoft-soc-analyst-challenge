@@ -1,0 +1,36 @@
+## Scenario 1 — Simulated Phishing Email Quarantined
+
+### Findings
+
+| Field | Result |
+| --- | --- |
+| Time received | December 19, 2026, at 14:48:33 UTC |
+| Recipient | `robertm@cybrnoypi.onmicrosoft.com` |
+| Sender | `mydfir-challenge-sl[@]proton[.]me` |
+| Subject | Banking Details URGENT |
+| Delivery action | Blocked |
+| Delivery location | Quarantine |
+| Quarantine reason | High Confidence Phish |
+| Policy | Default anti-spam policy |
+| Detection technology | Advanced filter |
+
+### Investigation
+
+Upon checking **Alerts > Explorer**, I found an email titled **Banking Details URGENT** sent by `mydfir-challenge-sl[@]proton[.]me` to `robertm@cybrnoypi.onmicrosoft.com`. Defender received the email on December 19, 2026, at 14:48:33 UTC. Defender classified it as **High Confidence Phish**, and the default anti-spam policy blocked delivery and sent it to quarantine before it reached the recipient’s inbox.
+
+The email used an urgent request to change financial information and was signed “IT Team” to make it look internal. It asked the recipient to click a link labeled **LINK**, which pointed to `hxxps://example[.]com`. The link was benign and used for the simulation. In a real phishing email, a similar request could lead the recipient to a page that asks for sensitive information or credentials.
+
+### 5 Ws and How
+
+- **WHO** — `mydfir-challenge-sl[@]proton[.]me` sent the email to `robertm@cybrnoypi.onmicrosoft.com`.
+- **WHAT** — Defender detected **Banking Details URGENT** as **High Confidence Phish**. The email was blocked and quarantined.
+- **WHEN** — Defender received the message on December 19, 2026, at **14:48:33 UTC**.
+- **WHERE** — The inbound email was held in Microsoft Defender Quarantine after the default anti-spam policy blocked it before it reached the recipient’s inbox in the `cybrnoypi.onmicrosoft.com` domain.
+- **WHY** — The urgent request appeared intended to pressure the recipient into clicking the link. The “IT Team” signature made the message look like it came from inside the organization.
+- **HOW** — The sender included a link labeled **LINK** in the message body and used an urgent request about financial information to encourage the recipient to click.
+
+### Screenshots
+
+<!-- Add the email preview showing the urgent request, link label, and IT Team signature. -->
+
+<!-- Add the Defender quarantine details showing the verdict, policy, and delivery action. -->
