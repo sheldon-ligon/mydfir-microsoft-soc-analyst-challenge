@@ -1,3 +1,5 @@
+# Mini Project 2 — MyDFIR Microsoft SOC Analyst Challenge
+
 ## Scenario 1 — Simulated Phishing Email Quarantined
 
 ### Findings
