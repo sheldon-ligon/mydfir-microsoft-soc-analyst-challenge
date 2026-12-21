@@ -29,6 +29,10 @@ The email used an urgent request to change financial information and was signed 
 - **WHY** — The urgent request appeared intended to pressure the recipient into clicking the link. The “IT Team” signature made the message look like it came from inside the organization.
 - **HOW** — The sender included a link labeled **LINK** in the message body and used an urgent request about financial information to encourage the recipient to click.
 
+### Recommendation
+
+I recommend notifying the recipient and providing some phishing awareness training on how to respond if this type of email reaches their inbox. They should avoid clicking the link, verify the request with the IT team through a trusted channel, and report the suspicious email.
+
 ### Screenshots
 
 <!-- Add the email preview showing the urgent request, link label, and IT Team signature. -->
