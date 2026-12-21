@@ -5,17 +5,15 @@ In this mini project we simulate a suspicious email, the we walk through on how 
 
 ### Findings
 
-| Field | Result |
-| --- | --- |
-| Time received | December 19, 2026, at 14:48:33 UTC |
-| Recipient | `robertm@cybrnoypi.onmicrosoft.com` |
-| Sender | `mydfir-challenge-sl[@]proton[.]me` |
-| Subject | Banking Details URGENT |
-| Delivery action | Blocked |
-| Delivery location | Quarantine |
-| Quarantine reason | High Confidence Phish |
-| Policy | Default anti-spam policy |
-| Detection technology | Advanced filter |
+- Time received - December 19, 2026, at 14:48:33 UTC 
+- Recipient - `robertm@cybrnoypi.onmicrosoft.com` 
+- Sender - `mydfir-challenge-sl[@]proton[.]me` |
+- Subject - Banking Details URGENT 
+- Delivery action - Blocked 
+- Delivery location - Quarantine 
+- Quarantine reason - High Confidence Phish 
+- Policy - anti-spam policy 
+- Detection technology - Advanced filter 
 
 ### Investigation
 
