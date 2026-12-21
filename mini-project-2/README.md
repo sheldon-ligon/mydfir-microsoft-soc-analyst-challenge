@@ -32,9 +32,11 @@ The email used an urgent request to change financial information and was signed 
 
 ### Recommendations
 
-Notifying the recipient about the situation and providing some phishing awareness training on how to respond if this type of email reaches their inbox. 
-Verify any email involving a request from the IT team, with the IT team through a trusted channel the legitimacy of the email, and report the suspicious email.
-Adding all the found email address connected to the sender to the block list.
+1. Notifying the recipient about the situation and providing some phishing awareness training on how to respond if this type of email reaches their inbox. 
+
+2. Verify any email involving a request from the IT team, with the IT team through a trusted channel the legitimacy of the email, and report the suspicious email.
+
+3. Adding all the found email address connected to the sender to the block list.
   
 
 ### Screenshots
