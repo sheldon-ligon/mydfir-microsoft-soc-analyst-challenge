@@ -41,6 +41,15 @@ The email used an urgent request to change financial information and was signed 
 
 ### Screenshots
 
+**Figure 1. Detected a quarantined email showed on the email list under Alert > Explorer**  
+The list shows the detail of an email received and quarantined with a threat type Phish.
+
+![Explorer Email list](images/mini-project-2-ss01.png)
+
+**Figure 2. Quarantined Email Details under Review > Explorer**  
+The list shows the details of the quarantined email.
+
+![Explorer Email list](images/mini-project-2-ss02.png)
 <!-- Add the email preview showing the urgent request, link label, and IT Team signature. -->
 
 <!-- Add the Defender quarantine details showing the verdict, policy, and delivery action. -->
