@@ -41,15 +41,27 @@ The email used an urgent request to change financial information and was signed 
 
 ### Screenshots
 
-**Figure 1. Detected a quarantined email showed on the email list under Alert > Explorer**  
-The list shows the detail of an email received and quarantined with a threat type Phish.
+**Figure 1. Quarantined email in Alerts > Explorer**  
+The email list shows the message with a threat type of **Phish** and a delivery location of **Quarantine**.
 
-![Explorer Email list](images/mini-project-2-ss01.png)
+![Explorer email list showing the quarantined message](images/mini-project-2-ss01.png)
 
-**Figure 2. Quarantined Email Details under Review > Explorer**  
-The list shows the details of the quarantined email.
+**Figure 2. Quarantined email in Review > Quarantine**  
+The quarantine list shows the email with **High Confidence Phish** as the quarantine reason.
 
-![Explorer Email list](images/mini-project-2-ss02.png)
-<!-- Add the email preview showing the urgent request, link label, and IT Team signature. -->
+![Quarantine list showing the message and quarantine reason](images/mini-project-2-ss02.png)
 
-<!-- Add the Defender quarantine details showing the verdict, policy, and delivery action. -->
+**Figure 3. Email content**  
+The email asks for an urgent change to financial information, includes a link labeled **LINK**, and is signed “IT Team.”
+
+![Email preview showing the urgent request and link](images/mini-project-2-ss03.png)
+
+**Figure 4. Quarantine and delivery details**  
+The details show that the **Default anti-spam policy** blocked delivery and that both the original and latest delivery locations were **Quarantine**.
+
+![Quarantine and delivery details showing the policy and blocked delivery](images/mini-project-2-ss04.png)
+
+**Figure 5. Email details and authentication**  
+The email details show the sender and recipient. The authentication results show that SPF, DKIM, and DMARC passed.
+
+![Email details showing the sender, recipient, and authentication results](images/mini-project-2-ss05.png)
