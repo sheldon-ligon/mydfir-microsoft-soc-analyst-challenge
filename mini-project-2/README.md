@@ -2,7 +2,15 @@
 In this mini project we simulate a suspicious email and walk through how the Safe Links and anti-phishing policies respond to it. 
 This write-up focuses on the investigation portion of the project and how a SOC Analyst would investigate and respond to the email using Microsoft Defender.
 
-## Scenario — Simulated Phishing Email Quarantined
+## Contents
+
+| Section |
+|---|
+| [Scenario - Simulated Phishing Email Quarantined](#scenario-1-simulated-phishing-email-quarantined) |
+| [My First Microsoft Sentinel Analytics Rule]() |
+|  |
+
+## Scenario 1 Simulated Phishing Email Quarantined
 
 ### Findings
 
