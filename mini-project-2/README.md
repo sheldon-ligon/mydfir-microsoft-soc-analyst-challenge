@@ -1,5 +1,6 @@
 # Mini Project 2 — MyDFIR Microsoft SOC Analyst Challenge
-In this mini project we simulate a suspicious email, the we walk through on how our created safe links policy and anti-phishing policy respond to this email. As well as how we walk through as how a  SOC analyst would investigate and respond.
+In this mini project we simulate a suspicious email and walk through how the Safe Links and anti-phishing policies respond to it. 
+This write-up focuses on the investigation portion of the project and how a SOC Analyst would investigate and respond to the email using Microsoft Defender.
 
 ## Scenario — Simulated Phishing Email Quarantined
 
