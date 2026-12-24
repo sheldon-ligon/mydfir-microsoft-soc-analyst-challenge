@@ -6,11 +6,11 @@ This write-up focuses on the investigation portion of the project and how a SOC 
 
 | Section |
 |---|
-| [Scenario - Simulated Phishing Email Quarantined](#scenario-1-simulated-phishing-email-quarantined) |
+| [Scenario 1 Simulated Phishing Email Quarantined](#scenario-1-simulated-phishing-email-quarantined) |
 | [My First Microsoft Sentinel Analytics Rule]() |
 |  |
 
-## Scenario Simulated Phishing Email Quarantined
+## Scenario 1 Simulated Phishing Email Quarantined
 
 ### Findings
 
