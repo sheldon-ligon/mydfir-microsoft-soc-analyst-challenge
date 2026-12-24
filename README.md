@@ -15,3 +15,5 @@ The MyDFIR 30-Day Microsoft SOC Analyst Challenge covers Microsoft Sentinel, Def
 - **Dashboard** — I built a Microsoft Sentinel workbook to see when failed Windows logons were concentrated and which account values had the most failures.
 - **Detection** — I created a scheduled analytics rule for repeated failed logons and verified that it generated alerts in the Microsoft Defender portal.
 - **Day 7 Challenge** — I used KQL to review seven days of Windows Security logs, check for matching successful logons, and document my findings and recommendation.
+
+### [Mini Project 2](mini-project-2/README.md)
