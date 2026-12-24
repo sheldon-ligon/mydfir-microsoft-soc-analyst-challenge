@@ -7,8 +7,8 @@ This write-up focuses on the investigation portion of the project and how a SOC 
 | Section |
 |---|
 | [Policy Configuration](#policy-configuration) |
-| [Scenario 1 Simulated Phishing Email Quarantined](#scenario-1-simulated-phishing-email-quarantined) |
-| [My First Microsoft Sentinel Analytics Rule](#scenario-2-email-delivered-and-link-clicked) |
+| [Scenario 1 - Simulated Phishing Email Quarantined](#scenario-1-simulated-phishing-email-quarantined) |
+| [Scenario 2 - Email Delivered and Link Clicked](#scenario-2-email-delivered-and-link-clicked) |
 
 ## Policy Configuration
 
