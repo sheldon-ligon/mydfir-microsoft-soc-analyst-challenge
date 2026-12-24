@@ -6,9 +6,27 @@ This write-up focuses on the investigation portion of the project and how a SOC 
 
 | Section |
 |---|
+| [Policy Configuration](#policy-configuration) |
 | [Scenario 1 Simulated Phishing Email Quarantined](#scenario-1-simulated-phishing-email-quarantined) |
 | [My First Microsoft Sentinel Analytics Rule]() |
-|  |
+
+## Policy Configuration
+
+**Safe Links policy status**  
+I created and enabled the `mydfir-sheldon-safelinkspolicy` policy in Microsoft Defender. The policy list shows that it was **On** with priority **0**.
+
+![Safe Links policy list showing the custom policy enabled](images/safe-links-policy-list.png)
+
+**Safe Links policy settings**  
+I applied the policy to my lab’s recipient domain and enabled email URL rewriting, real-time URL scanning, and click tracking. I also configured the policy to wait for URL scanning to finish before delivering the message.
+
+![Safe Links policy settings showing the recipient domain and protection settings](images/safe-links-policy-settings.png)
+
+**Link preview in the recipient’s inbox**  
+I opened **Banking Details URGENT** in the lab recipient’s inbox and hovered over **LINK**. The tooltip displayed `hxxps://example[.]com` as the original destination used in the simulation.
+
+![Outlook message showing the original URL in the link tooltip](images/safe-links-email-preview.png)
+
 
 ## Scenario 1 Simulated Phishing Email Quarantined
 
