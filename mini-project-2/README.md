@@ -8,7 +8,7 @@ This write-up focuses on the investigation portion of the project and how a SOC 
 |---|
 | [Policy Configuration](#policy-configuration) |
 | [Scenario 1 Simulated Phishing Email Quarantined](#scenario-1-simulated-phishing-email-quarantined) |
-| [My First Microsoft Sentinel Analytics Rule]() |
+| [My First Microsoft Sentinel Analytics Rule](#scenario-2-email-delivered-and-link-clicked) |
 
 ## Policy Configuration
 
@@ -28,7 +28,7 @@ I opened **Banking Details URGENT** in the lab recipient’s inbox and hovered o
 ![Outlook message showing the original URL in the link tooltip](images/safe-links-email-preview.png)
 
 
-## Scenario 1 Simulated Phishing Email Quarantined
+## Scenario 1: Simulated Phishing Email Quarantined
 
 ### Findings
 
