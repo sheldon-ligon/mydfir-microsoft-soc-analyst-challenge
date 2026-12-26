@@ -17,3 +17,7 @@ The MyDFIR 30-Day Microsoft SOC Analyst Challenge covers Microsoft Sentinel, Def
 - **Day 7 Challenge** — I used KQL to review seven days of Windows Security logs, check for matching successful logons, and document my findings and recommendation.
 
 ### [Mini Project 2](mini-project-2/README.md)
+
+- **Policy Configuration** — I configured Safe Links and anti-phishing policies in Microsoft Defender for Office 365 and documented the settings I used in my lab.
+- **Scenario 1 — Email Quarantined** — I reviewed a simulated phishing email in Defender and confirmed that the default anti-spam policy blocked delivery and quarantined it as High Confidence Phish.
+- **Scenario 2 — Email Delivered and Link Clicked** — I used Defender Explorer to match an allowed click to the delivered email using its Network Message ID. The link led to a benign example page used for the simulation.
