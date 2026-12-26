@@ -91,4 +91,11 @@ The details show that the **Default anti-spam policy** blocked delivery and that
 **Figure 5. Email details and authentication**  
 The email details show the sender and recipient. The authentication results show that SPF, DKIM, and DMARC passed.
 
+
+
 ![Email details showing the sender, recipient, and authentication results](images/mini-project-2-ss05.png)
+
+
+
+
+## Scenario 2: Email Delivered and Link Clicked
