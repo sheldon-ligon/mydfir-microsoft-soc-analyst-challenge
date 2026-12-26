@@ -99,3 +99,45 @@ The email details show the sender and recipient. The authentication results show
 
 
 ## Scenario 2: Email Delivered and Link Clicked
+
+### Investigation
+
+Upon checking **Alerts > Explorer**, I found an email titled **Banking Details URGENT** sent by `mydfir-challenge-sl[@]proton[.]me` to `robertm@cybrnoypi.onmicrosoft.com`. Defender received the email on December 19, 2026, at 14:48:33 UTC. Defender classified it as **High Confidence Phish**, and the default anti-spam policy blocked delivery and sent it to quarantine before it reached the recipient’s inbox.
+
+The email used an urgent request to change financial information and was signed “IT Team” to make it look internal. It asked the recipient to click a link labeled **LINK**, which pointed to `hxxps://example[.]com`. The link was benign and used for the simulation. In a real phishing email, a similar request could lead the recipient to a page that asks for sensitive information or credentials.
+
+### 5 Ws and How
+
+- **WHO** — `mydfir-challenge-sl[@]proton[.]me` sent the email to `jennys@cybrnoypi.onmicrosoft.com`.
+- **WHAT** — Defender delivered **Banking Details URGENT** to Jenny’s inbox and showed **None** for the email’s threat classification. Defender later recorded an **Allowed** click to `hxxps://example[.]com`.
+- **WHERE** — The email was delivered to Jenny’s Outlook inbox. I found the click under **Microsoft Defender > Explorer > URL clicks**.
+- **WHEN** — The recepient received the email on **December 19, 2026, at 14:18 UTC**. The click was recorded on **December 26, 2026, at 10:12 UTC**.
+- **WHY** — The email used an urgent request to change financial information to pressure the recipient into clicking the link. The “IT Team” signature made the request look internal.
+- **HOW** — The sender included a link labeled **LINK** in the email body. I matched the **Network Message ID** in the email details to the one in the URL click record, which tied the click to this specific message.
+
+### Screenshots
+
+**Figure 6. Email received in the recipient’s inbox**  
+The recipient’s Outlook inbox shows **Banking Details URGENT**. The message asks for an urgent change to financial information, includes a link labeled **LINK**, and is signed “IT Team.”
+
+![Outlook inbox showing the simulated phishing email](images/scenario-2-inbox.png)
+
+**Figure 7. Email delivery details in Defender**  
+Defender shows **Delivered** as the delivery action and **Inbox/folder** as the delivery location. I used the **Network Message ID** from this view to identify the same email in the URL click record.
+
+![Defender email details showing delivery and the Network Message ID](images/scenario-2-delivery-details.png)
+
+**Figure 8. Allowed URL click in Defender Explorer**  
+The **URL clicks** tab shows that Defender recorded an **Allowed** click to `hxxps://example[.]com` on December 26, 2026, at **10:12 UTC**. The **Network Message ID** matches the delivered email in Figure 7.
+
+![Defender Explorer showing the allowed click and matching Network Message ID](images/scenario-2-url-click.png)
+
+**Figure 9. URL verdict in Defender**  
+The URL details show **No active verdict** for `example[.]com` at the time of review.
+
+![Defender URL details showing no active verdict](images/scenario-2-url-verdict.png)
+
+**Figure 10. IANA reference for the simulation URL**  
+IANA lists `example[.]com` as a domain reserved for documentation. I used it as a benign destination for this simulation.
+
+![IANA documentation explaining the purpose of example.com](images/scenario-2-iana-reference.png)
