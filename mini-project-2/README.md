@@ -34,7 +34,7 @@ I opened **Banking Details URGENT** in the lab recipient’s inbox and hovered o
 
 - Time received - December 19, 2026, at 14:48:33 UTC 
 - Recipient - `robertm@cybrnoypi.onmicrosoft.com` 
-- Sender - `mydfir-challenge-sl[@]proton[.]me` |
+- Sender - `mydfir-challenge-sl[@]proton[.]me`
 - Subject - Banking Details URGENT 
 - Delivery action - Blocked 
 - Delivery location - Quarantine 
