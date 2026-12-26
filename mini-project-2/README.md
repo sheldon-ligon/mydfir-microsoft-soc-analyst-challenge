@@ -98,11 +98,20 @@ The email details show the sender and recipient. The authentication results show
 
 ## Scenario 2: Email Delivered and Link Clicked
 
+### Findings
+
+- Time received - December 19, 2026, at 14:18 UTC 
+- Time URL Clicked - December 26, 2026, at 10:12 UTC
+- Recipient - `jennys@cybrnoypi.onmicrosoft.com` 
+- Sender - `mydfir-challenge-sl[@]proton[.]me` |
+- Subject - Banking Details URGENT 
+- Delivery action - Delivered
+- Delivery location - Recipient's email
+- Detection - Advanced filter, URL Click action
+
 ### Investigation
 
-Upon checking **Alerts > Explorer**, I found an email titled **Banking Details URGENT** sent by `mydfir-challenge-sl[@]proton[.]me` to `robertm@cybrnoypi.onmicrosoft.com`. Defender received the email on December 19, 2026, at 14:48:33 UTC. Defender classified it as **High Confidence Phish**, and the default anti-spam policy blocked delivery and sent it to quarantine before it reached the recipient’s inbox.
 
-The email used an urgent request to change financial information and was signed “IT Team” to make it look internal. It asked the recipient to click a link labeled **LINK**, which pointed to `hxxps://example[.]com`. The link was benign and used for the simulation. In a real phishing email, a similar request could lead the recipient to a page that asks for sensitive information or credentials.
 
 ### 5 Ws and How
 
