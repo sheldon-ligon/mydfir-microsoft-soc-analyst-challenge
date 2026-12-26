@@ -111,10 +111,16 @@ The email details show the sender and recipient. The authentication results show
 - Delivery location - Recipient's email
 - Detection - Advanced filter, URL Click action
 
+
 ### Investigation
 
+### Investigation
 
+Upon checking **Alerts > Explorer > URL clicks**, I found that Defender recorded an **Allowed** click to `hxxps://example[.]com` for `jennys@cybrnoypi.onmicrosoft.com` on December 26, 2026, at **10:12 UTC**.
 
+I used the **Network Message ID** from the click record to find and verify the original email, **Banking Details URGENT**. The email details showed that it was received on December 19, 2026, at **14:18 UTC**. Defender showed **Delivered** as the delivery action and **Inbox/folder** as both the original and latest delivery locations.
+
+I reviewed the email and found that it asked for an urgent change to financial information, included a link labeled **LINK**, and was signed “IT Team.” The link led to a benign example page used for the simulation. In a real phishing email, clicking a similar link could take the recipient to a page that asks for credentials or financial information.
 ### 5 Ws and How
 
 - **WHO** — `mydfir-challenge-sl[@]proton[.]me` sent the email to `jennys@cybrnoypi.onmicrosoft.com`.
